@@ -2,7 +2,7 @@
 
 Aplikasi portofolio untuk mencatat aset, meninjau pengajuan perubahan, dan melihat riwayat audit. Dibangun dengan **Next.js**, **Express**, dan **PostgreSQL**.
 
-**[Buka demo online](https://inventaris-tonasa-irfan.muhghaza439.chatgpt.site/login/)** · [Panduan penggunaan](#panduan-penggunaan) · [Jalankan lokal](#jalankan-lokal-dengan-postgresql) · [Deploy ke cloud](#deploy-ke-cloud)
+**[Buka demo online](https://inventaris-tonasa.vercel.app/)** · [Panduan penggunaan](#panduan-penggunaan) · [Jalankan lokal](#jalankan-lokal-dengan-postgresql) · [Deploy ke cloud](#deploy-ke-cloud)
 
 ## Mulai dari sini
 
